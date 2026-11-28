@@ -46,7 +46,4 @@ Bridging high-level web applications with silicon-level hardware design and RTL 
 
 ---
 
-### Connect With Me
-- **LinkedIn:** [linkedin.com/in/your-handle](#)
-- **Portfolio:** [your-portfolio-link.com](#)
-- **Email:** your.email@example.com
+
